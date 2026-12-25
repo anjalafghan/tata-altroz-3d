@@ -1,12 +1,12 @@
-# Tata Altroz 3D model
+# Tata Altroz 3D model: free download (GLB and Blender)
 
-A free 3D model of the 2020–2022 Tata Altroz, real size, built from scratch in Blender.
+A free, real-size 3D model of the Tata Altroz hatchback (2020–2022), built from scratch in Blender. Download it as GLB/glTF or as a `.blend` file, for renders, games, websites, AR and animation. Paid work is fine too, with credit.
 
-![Front view](images/front.png)
+![Free Tata Altroz 3D model, front view, rendered in Blender](images/front.png)
 
 | Back | Side |
 |---|---|
-| ![Back view](images/back.png) | ![Side view](images/side.png) |
+| ![Tata Altroz 3D model, rear view](images/back.png) | ![Tata Altroz 3D model, side view](images/side.png) |
 
 ## Download
 
@@ -21,12 +21,22 @@ A free 3D model of the 2020–2022 Tata Altroz, real size, built from scratch in
 - **Wheels** are four separate objects with their centre at the axle, so they can turn.
 - **Inside** is a simple cabin that looks right through the windows, not a detailed dashboard.
 
+## How to open it
+
+- **Blender:** open `altroz.blend`, or use **File → Import → glTF 2.0** for a GLB file.
+- **Unity, Unreal Engine, Godot and three.js:** use `altroz-light.glb`. Unity needs a glTF importer, such as glTFast. I've only tested the files in Blender.
+- **Need OBJ, FBX or STL?** Open the `.blend` file and export it from Blender.
+
 ## Worth knowing
 
 - It's modelled on one real car, with 16-hole steel wheels, aftermarket fog lamps and guards on the rear bumper corners. Other versions differ.
 - The shape is measured from photos, not from factory drawings. It looks right, but don't use it to make parts that must fit.
 - The doors, bonnet and tailgate don't open.
 - Tata's badge is left out because it's a trademark.
+
+## See it in use
+
+This car is the star of [Altroz head unit](https://github.com/anjalafghan/altroz-head-unit), a home screen and music player for Android car stereos.
 
 ## Licence
 
